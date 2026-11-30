@@ -1,0 +1,7 @@
+int a = 5
+int b = 6;
+if (a > b { a = 1; }
+b = ;
+int c = 7;
+int f() { int g() { } 3 = 4; }
+void v;

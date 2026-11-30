@@ -1,0 +1,4 @@
+int x = 5 $ 3;
+string s = "sin cerrar;
+int y = 12abc;
+int z = 7 % 2;

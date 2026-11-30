@@ -1,0 +1,7 @@
+// Léxico correcto: palabras reservadas, literales, operadores y comentarios
+/* comentario
+   de bloque */
+int x = 10;
+float y = 2.5;
+string s = "hola\n";
+imprimir(x + 1, y * 2, s);

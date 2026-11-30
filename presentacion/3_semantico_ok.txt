@@ -1,0 +1,10 @@
+// Tipos correctos: int->float implícito, llamadas y return bien tipados
+float media(int a, int b) {
+    return (a + b) / 2.0;
+}
+int main() {
+    float m = media(3, 4);
+    string t = "media: ";
+    imprimir(t, m);
+    return 0;
+}

@@ -1,0 +1,10 @@
+// Recursión sin caso base: más de 1000 llamadas anidadas
+int infinita(int n) {
+    return infinita(n + 1);
+}
+
+int main() {
+    imprimir("inicio");
+    imprimir(infinita(0));
+    return 0;
+}

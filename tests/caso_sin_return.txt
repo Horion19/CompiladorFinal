@@ -1,0 +1,4 @@
+// Error de ejecución: main (única función exenta de la verificación estática) termina sin return
+int main() {
+    imprimir(1);
+}

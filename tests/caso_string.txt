@@ -1,0 +1,12 @@
+// Cadenas (extra): concatenación y comparación
+int main() {
+    string a = "Hola";
+    string b = "Mundo";
+    string c = a + " " + b + "!";
+    imprimir(c);
+    if (a == "Hola") imprimir("iguales"); else imprimir("distintas");
+    if (a != b) imprimir("a y b son distintas");
+    string vacia;
+    imprimir("[" + vacia + "]");
+    return 0;
+}

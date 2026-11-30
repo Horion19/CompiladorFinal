@@ -1,0 +1,11 @@
+// Extra: plegado de constantes y peephole (compilar con --optimizar)
+int main() {
+    int a = 2 * 3 + 4;
+    float f = 1.5 * 2;
+    int x = a;
+    x = x + 1;
+    if (1 < 2) imprimir("siempre", a, f, x);
+    if (5 == 6) imprimir("nunca");
+    imprimir(-(3 - 8), 7 / 2, 10 / (5 - 5));
+    return 0;
+}

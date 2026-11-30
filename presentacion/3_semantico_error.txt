@@ -1,0 +1,7 @@
+int main() {
+    int n = 3.5;
+    y = 4;
+    string s = "a" + 1;
+    int r = suma(1, 2);
+    return;
+}

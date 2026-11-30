@@ -1,0 +1,32 @@
+// Caso de éxito: funciones, if, while, for y recursión
+int mcd(int a, int b) {
+    if (b == 0) return a;
+    return mcd(b, a - (a / b) * b);
+}
+
+int potencia(int base, int exp) {
+    int r = 1;
+    for (int i = 0; i < exp; i = i + 1) {
+        r = r * base;
+    }
+    return r;
+}
+
+int contarPares(int limite) {
+    int n = 0;
+    int k = 1;
+    while (k <= limite) {
+        if (k - (k / 2) * 2 == 0) {
+            n = n + 1;
+        }
+        k = k + 1;
+    }
+    return n;
+}
+
+int main() {
+    imprimir("mcd(48, 18) =", mcd(48, 18));
+    imprimir("2^10 =", potencia(2, 10));
+    imprimir("pares hasta 20:", contarPares(20));
+    return 0;
+}

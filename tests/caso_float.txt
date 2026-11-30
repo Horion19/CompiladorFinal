@@ -1,0 +1,14 @@
+// Datos float (extra): conversión int -> float, operaciones y comparaciones
+float promedio(float a, float b, float c) {
+    return (a + b + c) / 3;
+}
+
+int main() {
+    float p = promedio(7.5, 8, 9.25);
+    imprimir("Promedio:", p);
+    float x = 10;
+    imprimir(x / 4, -x, x > 5.5, x == 10, 3 < 2.5);
+    float y;
+    if (y) imprimir("y no es cero"); else imprimir("y vale cero");
+    return 0;
+}

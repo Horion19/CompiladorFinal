@@ -1,0 +1,13 @@
+// Error semántico: función con tipo de retorno que no retorna en todos sus caminos
+int signo(int n) {
+    if (n > 0) {
+        return 1;
+    }
+}
+
+int main() {
+    imprimir(signo(5));
+    imprimir(signo(-5));
+    imprimir("Esto no se imprime");
+    return 0;
+}

@@ -1,0 +1,6 @@
+int x = 5
+int main() {
+    imprimir(x;
+    int = 3;
+    return 0;
+}

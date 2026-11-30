@@ -1,0 +1,5 @@
+int a = 5 $ 3;
+string s = "sin cerrar;
+int b = 12abc;
+int c = 4 % 2;
+/* comentario sin cerrar

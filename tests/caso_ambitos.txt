@@ -1,0 +1,33 @@
+// Ámbitos: globales, locales, sombreado y bloques hermanos con tipos distintos
+int x = 1;
+
+void mostrar() {
+    imprimir("global x =", x);
+}
+
+int main() {
+    imprimir("x =", x);
+    {
+        int x = 2;
+        imprimir("interno x =", x);
+        {
+            int x = 3;
+            imprimir("mas interno x =", x);
+        }
+        imprimir("interno x =", x);
+    }
+    {
+        float x = 2.5;
+        imprimir("float x =", x);
+    }
+    x = x + 10;
+    mostrar();
+    for (int i = 0; i < 2; i = i + 1) {
+        int t1 = i;
+        imprimir("t1 =", t1);
+    }
+    for (int i = 5; i < 7; i = i + 1) {
+        imprimir("i =", i);
+    }
+    return 0;
+}

@@ -1,0 +1,23 @@
+// Promedio de 3 notas con funciones
+int suma3(int a, int b, int c) {
+    return a + b + c;
+}
+
+int promedio(int a, int b, int c) {
+    return suma3(a, b, c) / 3;
+}
+
+int main() {
+    int n1 = 80;
+    int n2 = 90;
+    int n3 = 100;
+    int prom = promedio(n1, n2, n3);
+    imprimir("Notas:", n1, n2, n3);
+    imprimir("Promedio:", prom);
+    if (prom >= 60) {
+        imprimir("Aprobado");
+    } else {
+        imprimir("Reprobado");
+    }
+    return 0;
+}

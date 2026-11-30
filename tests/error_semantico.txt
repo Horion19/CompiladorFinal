@@ -1,0 +1,18 @@
+int x = 1;
+int x = 2;
+float f = 2.5;
+int n = f;
+y = 3;
+string s = "a" + 1;
+int r = suma(1, 2);
+int dos(int a, string b) { return a; }
+dos(1);
+dos("a", "b");
+void v() { return 1; }
+int w() { return; }
+imprimir(v());
+if ("a") imprimir("x");
+{ int z = 1; }
+z = 2;
+int k = q + 1 * 2;
+return 5;

@@ -1,0 +1,9 @@
+// Recursión controlada: factorial
+int fact(int n) {
+    if (n <= 1) return 1;
+    return n * fact(n - 1);
+}
+int main() {
+    imprimir("5! =", fact(5));
+    return 0;
+}
